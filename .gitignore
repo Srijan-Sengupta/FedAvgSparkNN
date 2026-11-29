@@ -46,3 +46,4 @@ bin/
 # Data & Spark tmp
 HIGGS.csv
 spark-tmp/
+*.csv
