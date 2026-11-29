@@ -43,7 +43,7 @@ FEATURE_TYPE = "binary"     # 'binary' (0/1), 'float_binary' (0.0/1.0), 'continu
 LABEL_FORMAT = "int"        # 'int' (0/1) or 'float' (0.0/1.0)
 DEFAULT_PRESET = "balanced" # 'balanced', 'majority', 'parity', 'dnf', 'cnf'
 INCLUDE_HEADER = False      # Set True to add CSV header "f0,f1,...,f27,label"
-LABEL_ON_29TH_FIELD = True  # True puts label on 29th field; False puts label on 1st field
+LABEL_ON_29TH_FIELD = False  # True puts label on 29th field; False puts label on 1st field
 RANDOM_SEED = 42            # Seed for reproducible data generation (or None)
 CHUNK_SIZE = 100000         # Process rows in chunks for memory-efficient generation
 # ==============================================================================
