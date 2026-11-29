@@ -25,7 +25,7 @@ import static org.apache.spark.sql.functions.stddev;
 public class Main {
 
     // Default configuration (consistent with HiggsMapReduceNN & Federated Learning paper)
-    static final String DEFAULT_DATA_PATH = "HIGGS.csv";
+    static final String DEFAULT_DATA_PATH = "dataset.csv";
     static final int N_FEATURES = 28;
     static final int[] HIDDEN_LAYERS = {16, 8};
     static final int OUTPUT_SIZE = 1;
@@ -33,7 +33,7 @@ public class Main {
     static final long SEED = 42L;
 
     // Default execution parameters
-    static int maxRows = 200_000;          // Set <= 0 for all rows (11M)
+    static int maxRows = 10_000_000;          // Set <= 0 for all rows (11M)
     static int numClients = 100;           // K clients
     static double clientFraction = 0.1;    // C = 0.1 (10% clients per round)
     static int localEpochs = 5;            // E = 5 local passes
@@ -42,7 +42,7 @@ public class Main {
     static int fedAvgRounds = 20;          // communication rounds
 
     // MapReduce SGD parameters
-    static int mapReduceEpochs = 10;
+    static int mapReduceEpochs = 20;
     static int mapReduceBatchSize = 10_000;
     static double mapReduceAlpha = 0.5;
 
